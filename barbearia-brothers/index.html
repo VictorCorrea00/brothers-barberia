@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Barbearia Brothers — Barbería Premium en Santana do Livramento</title>
+  <meta name="description" content="Barbearia Brothers: barbería premium en Santana do Livramento, Brasil. Cortes clásicos y modernos, afeitado con navaja, tratamiento capilar. El arte de lucir bien, de hermano a hermano." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===================== NAVIGATION ===================== -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#inicio" class="nav-logo">Brothers</a>
+      <ul class="nav-links">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#galeria">Galería</a></li>
+        <li><a href="#resenas">Reseñas</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+      <button class="hamburger" aria-label="Menú">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="inicio">
+    <div class="hero-bg">
+      <img
+        src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=1920&q=80"
+        alt="Barbero profesional trabajando con cortadora"
+        loading="eager"
+      />
+    </div>
+    <div class="hero-overlay"></div>
+
+    <div class="hero-badge">
+      <span class="star">⭐</span> 4.8 en Google · 42 opiniones
+    </div>
+
+    <div class="hero-content">
+      <h1>Donde el estilo<br>es una <span>tradición.</span></h1>
+      <p>Barbería premium en el corazón de Santana do Livramento.</p>
+      <div class="hero-buttons">
+        <a href="https://wa.me/093424778?text=Hola%2C%20quiero%20reservar%20un%20turno%20en%20Barbearia%20Brothers" class="btn-primary" target="_blank" rel="noopener">Reservar turno</a>
+        <a href="#servicios" class="btn-outline">Ver servicios</a>
+      </div>
+    </div>
+  </section>
+
+  <hr class="gold-rule" />
+
+  <!-- ===================== NOSOTROS ===================== -->
+  <section class="nosotros" id="nosotros">
+    <div class="container">
+      <div class="nosotros-grid">
+        <div class="nosotros-img reveal">
+          <img
+            src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?auto=format&fit=crop&w=800&q=80"
+            alt="Los hermanos barberos en su barbería"
+            loading="lazy"
+          />
+        </div>
+        <div class="nosotros-text reveal">
+          <span class="eyebrow">Quiénes Somos</span>
+          <h2 class="section-headline">Más que una barbería.<br>Una hermandad.</h2>
+          <p>
+            En Barbearia Brothers creemos que un buen corte no es solo un servicio: es un ritual.
+            Somos dos hermanos que compartimos la misma pasión por el oficio, la precisión en cada
+            trazo y el compromiso de que cada cliente salga sintiendo la mejor versión de sí mismo.
+            Desde cortes clásicos con degradado hasta afeitados con navaja y toalla caliente,
+            cada detalle cuenta.
+          </p>
+          <p>
+            Ubicados en el corazón de Sant'Ana do Livramento — justo en la frontera entre Brasil
+            y Uruguay — recibimos con orgullo a clientes de ambos lados. Nuestra barbería es un
+            punto de encuentro, un espacio de confianza donde la tradición del barbero se mezcla
+            con el estilo moderno.
+          </p>
+          <div class="stat-pills">
+            <div class="stat-pill">4.8★ Calificación</div>
+            <div class="stat-pill">+42 Reseñas</div>
+            <div class="stat-pill">📍 Desde el centro</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="gold-rule" />
+
+  <!-- ===================== SERVICIOS ===================== -->
+  <section class="servicios" id="servicios">
+    <div class="container">
+      <div class="servicios-header reveal">
+        <span class="eyebrow">Lo Que Hacemos</span>
+        <h2 class="section-headline">Cada visita, un resultado impecable.</h2>
+      </div>
+
+      <div class="services-grid">
+        <!-- Corte de cabello -->
+        <div class="service-card reveal">
+          <div class="service-card-img">
+            <img
+              src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=600&q=80"
+              alt="Corte de cabello degradado limpio"
+              loading="lazy"
+            />
+          </div>
+          <div class="service-card-body">
+            <span class="service-icon">✂️</span>
+            <h3>Corte de cabello</h3>
+            <p>Clásico o moderno, siempre preciso.</p>
+          </div>
+        </div>
+
+        <!-- Corte de barba -->
+        <div class="service-card reveal">
+          <div class="service-card-img">
+            <img
+              src="https://images.unsplash.com/photo-1621607505837-5765e2efe4e1?auto=format&fit=crop&w=600&q=80"
+              alt="Perfilado de barba con navaja"
+              loading="lazy"
+            />
+          </div>
+          <div class="service-card-body">
+            <span class="service-icon">🪒</span>
+            <h3>Corte de barba</h3>
+            <p>Perfilado, degradado o completo.</p>
+          </div>
+        </div>
+
+        <!-- Afeitado con navaja -->
+        <div class="service-card reveal">
+          <div class="service-card-img">
+            <img
+              src="https://images.unsplash.com/photo-1503951914875-452d3767b4e0?auto=format&fit=crop&w=600&q=80"
+              alt="Afeitado tradicional con navaja"
+              loading="lazy"
+            />
+          </div>
+          <div class="service-card-body">
+            <span class="service-icon">🔪</span>
+            <h3>Afeitado con navaja</h3>
+            <p>La experiencia tradicional definitiva.</p>
+          </div>
+        </div>
+
+        <!-- Corte + Barba -->
+        <div class="service-card reveal">
+          <div class="service-card-img">
+            <img
+              src="https://images.unsplash.com/photo-1596728325488-58c87691e9af?auto=format&fit=crop&w=600&q=80"
+              alt="Resultado de corte y barba completo"
+              loading="lazy"
+            />
+          </div>
+          <div class="service-card-body">
+            <span class="service-icon">💈</span>
+            <h3>Corte + Barba</h3>
+            <p>El combo completo para lucir al máximo.</p>
+          </div>
+        </div>
+
+        <!-- Tratamiento capilar -->
+        <div class="service-card reveal">
+          <div class="service-card-img">
+            <img
+              src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?auto=format&fit=crop&w=600&q=80"
+              alt="Tratamiento capilar profesional"
+              loading="lazy"
+            />
+          </div>
+          <div class="service-card-body">
+            <span class="service-icon">💆</span>
+            <h3>Tratamiento capilar</h3>
+            <p>Hidratación y cuidado profesional.</p>
+          </div>
+        </div>
+
+        <!-- Cejas -->
+        <div class="service-card reveal">
+          <div class="service-card-img">
+            <img
+              src="https://images.unsplash.com/photo-1519500099198-fd1c7f2c05b4?auto=format&fit=crop&w=600&q=80"
+              alt="Perfilado de cejas masculino"
+              loading="lazy"
+            />
+          </div>
+          <div class="service-card-body">
+            <span class="service-icon">👁️</span>
+            <h3>Cejas</h3>
+            <p>El detalle que marca la diferencia.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="gold-rule" />
+
+  <!-- ===================== GALERÍA ===================== -->
+  <section class="galeria" id="galeria">
+    <div class="container">
+      <div class="galeria-header reveal">
+        <span class="eyebrow">Nuestro Trabajo</span>
+        <h2 class="section-headline">Resultados que hablan por sí solos.</h2>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item reveal">
+          <img
+            src="https://images.unsplash.com/photo-1622287162716-f311baa1a2b8?auto=format&fit=crop&w=600&h=800&q=80"
+            alt="Resultado de corte degradado"
+            loading="lazy"
+          />
+        </div>
+        <div class="gallery-item reveal">
+          <img
+            src="https://images.unsplash.com/photo-1620331311520-246422fd82f9?auto=format&fit=crop&w=600&h=400&q=80"
+            alt="Corte taper fade terminado"
+            loading="lazy"
+          />
+        </div>
+        <div class="gallery-item reveal">
+          <img
+            src="https://images.unsplash.com/photo-1621607505837-5765e2efe4e1?auto=format&fit=crop&w=600&h=400&q=80"
+            alt="Esculpido de barba profesional"
+            loading="lazy"
+          />
+        </div>
+        <div class="gallery-item reveal">
+          <img
+            src="https://images.unsplash.com/photo-1596728325488-58c87691e9af?auto=format&fit=crop&w=600&h=400&q=80"
+            alt="Look completo: corte y barba"
+            loading="lazy"
+          />
+        </div>
+        <div class="gallery-item reveal">
+          <img
+            src="https://images.unsplash.com/photo-1585747860019-024e766467eb?auto=format&fit=crop&w=600&h=400&q=80"
+            alt="Interior de la barbería"
+            loading="lazy"
+          />
+        </div>
+        <div class="gallery-item reveal">
+          <img
+            src="https://images.unsplash.com/photo-1634480937074-a25a5f14da41?auto=format&fit=crop&w=1200&h=400&q=80"
+            alt="Barbero concentrado durante un corte"
+            loading="lazy"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="gold-rule" />
+
+  <!-- ===================== RESEÑAS ===================== -->
+  <section class="resenas" id="resenas">
+    <div class="container">
+      <div class="resenas-header reveal">
+        <span class="eyebrow">Lo Que Dicen Nuestros Clientes</span>
+        <h2 class="section-headline">4.8 ★ en Google</h2>
+      </div>
+
+      <div class="reviews-grid">
+        <!-- Review 1 -->
+        <div class="review-card reveal">
+          <div class="review-header">
+            <div class="review-avatar">
+              <img
+                src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&h=120&q=80"
+                alt="Rodrigo M."
+                loading="lazy"
+              />
+            </div>
+            <div class="review-info">
+              <h4>Rodrigo M.</h4>
+              <span>Hace 2 semanas</span>
+            </div>
+          </div>
+          <div class="review-stars">★★★★★</div>
+          <p>
+            "La mejor barbería de la frontera, sin dudas. Los hermanos tienen una mano increíble
+            para el degradado y siempre salgo conforme. El ambiente es de primera y te sentís
+            como en casa."
+          </p>
+        </div>
+
+        <!-- Review 2 -->
+        <div class="review-card reveal">
+          <div class="review-header">
+            <div class="review-avatar">
+              <img
+                src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&h=120&q=80"
+                alt="Diego F."
+                loading="lazy"
+              />
+            </div>
+            <div class="review-info">
+              <h4>Diego F.</h4>
+              <span>Hace 1 mes</span>
+            </div>
+          </div>
+          <div class="review-stars">★★★★★</div>
+          <p>
+            "Vengo desde Rivera solo para cortarme acá. El afeitado con navaja y toalla caliente
+            es una experiencia que no se consigue en cualquier lado. Atención de diez, profesionales
+            de verdad."
+          </p>
+        </div>
+
+        <!-- Review 3 -->
+        <div class="review-card reveal">
+          <div class="review-header">
+            <div class="review-avatar">
+              <img
+                src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=120&h=120&q=80"
+                alt="Matías G."
+                loading="lazy"
+              />
+            </div>
+            <div class="review-info">
+              <h4>Matías G.</h4>
+              <span>Hace 3 semanas</span>
+            </div>
+          </div>
+          <div class="review-stars">★★★★★</div>
+          <p>
+            "Cliente fijo hace más de un año. El trato es impecable, los cortes siempre quedan
+            exactos y el precio es justo. Si buscás calidad y buena onda, Brothers es el lugar."
+          </p>
+        </div>
+      </div>
+
+      <div class="reviews-cta reveal">
+        <a href="https://www.google.com/maps" target="_blank" rel="noopener">
+          Ver todas las opiniones en Google →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <hr class="gold-rule" />
+
+  <!-- ===================== CONTACTO ===================== -->
+  <section class="contacto" id="contacto">
+    <div class="container">
+      <div class="contacto-header reveal">
+        <span class="eyebrow">Encuéntranos</span>
+        <h2 class="section-headline">Contacto &amp; Horarios</h2>
+      </div>
+
+      <div class="contacto-grid">
+        <div class="contact-info reveal">
+          <div class="contact-item">
+            <div class="contact-icon">📍</div>
+            <div class="contact-item-text">
+              <h4>Dirección</h4>
+              <p>Av. Tamandaré, 1484 - Centro<br>Sant'Ana do Livramento - RS, Brasil</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">📞</div>
+            <div class="contact-item-text">
+              <h4>Teléfono</h4>
+              <a href="tel:093424778">093 424 778</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">🕘</div>
+            <div class="contact-item-text">
+              <h4>Horarios</h4>
+              <p>Lun – Sáb: 9:00 a.m. – 7:00 p.m.<br>Dom: Cerrado</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-map reveal">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3452.3!2d-55.5327!3d-30.8908!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzDCsDUzJzI3LjAiUyA1NcKwMzEnNTcuNyJX!5e0!3m2!1ses!2sbr!4v1700000000000!5m2!1ses!2sbr"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Mapa de Barbearia Brothers"
+          ></iframe>
+        </div>
+      </div>
+
+      <div class="contacto-cta reveal">
+        <a
+          href="https://www.google.com/maps/dir/?api=1&destination=Av.+Tamandaré,+1484+-+Centro,+Sant'Ana+do+Livramento+-+RS"
+          class="btn-primary"
+          target="_blank"
+          rel="noopener"
+        >
+          ¿Cómo llegar? →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <hr class="gold-rule" />
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-logo">Brothers</div>
+      <hr class="footer-rule" />
+      <p class="footer-tagline">Barbería · Sant'Ana do Livramento, Brasil</p>
+      <p class="footer-phone"><a href="tel:093424778">093 424 778</a></p>
+
+      <div class="footer-socials">
+        <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+          </svg>
+        </a>
+        <a href="https://wa.me/093424778?text=Hola%2C%20quiero%20reservar%20un%20turno%20en%20Barbearia%20Brothers" target="_blank" rel="noopener" aria-label="WhatsApp">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+          </svg>
+        </a>
+      </div>
+
+      <p class="footer-copy">© 2025 Barbearia Brothers. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- ===================== WHATSAPP FLOATING BUTTON ===================== -->
+  <a
+    href="https://wa.me/093424778?text=Hola%2C%20quiero%20reservar%20un%20turno%20en%20Barbearia%20Brothers"
+    class="whatsapp-btn"
+    target="_blank"
+    rel="noopener"
+    aria-label="Contactar por WhatsApp"
+  >
+    <svg viewBox="0 0 24 24">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+  </a>
+
+  <script src="main.js"></script>
+</body>
+</html>
